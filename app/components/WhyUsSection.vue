@@ -13,10 +13,10 @@ import { businessInfo } from '~/data/business'
         <span
           class="inline-block rounded-full bg-red-800/10 px-4 py-1 text-sm font-semibold text-red-800 dark:bg-amber-500/15 dark:text-amber-400"
         >
-          لماذا شركة المحترف؟
+          لماذا شركة الزناتي؟
         </span>
         <h2 class="mt-4 text-3xl font-bold text-stone-900 sm:text-4xl dark:text-white">
-          المحترف.. سيبها لناسها!
+          الزناتي.. سيبها لناسها!
         </h2>
       </div>
 
@@ -42,7 +42,7 @@ import { businessInfo } from '~/data/business'
         </div>
       </div>
 
-      <!-- Al-Mohtaref Promise Banner -->
+      <!-- Al-Zanaty Promise Banner -->
       <div
         class="mt-12 overflow-hidden rounded-3xl border border-amber-500/35 bg-gradient-to-l from-crimson-900 via-red-950 to-crimson-950 p-8 text-white shadow-xl sm:p-10"
         data-aos="fade-up"
@@ -55,7 +55,7 @@ import { businessInfo } from '~/data/business'
               الإسكندرية • تغطية شاملة لجميع المحافظات
             </span>
             <h3 class="mt-3 text-2xl font-bold sm:text-3xl">
-              المحترف.. لنقل ورفع الموبيليا والأثاث المنزلي بأمان تام
+              الزناتي.. لنقل ورفع الموبيليا والأثاث المنزلي بأمان تام
             </h3>
             <p class="mt-3 text-sm leading-relaxed text-stone-200 sm:text-base">
               نضمن لك تجربة نقل مريحة ومنظمة بدون أي قلق على مقتنياتك، مع تجهيزات متكاملة من الباب للباب:

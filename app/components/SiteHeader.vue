@@ -25,18 +25,10 @@ function closeMenu() {
       <!-- Brand -->
       <NuxtLink
         to="/"
-        aria-label="شركة المحترف لنقل ورفع الأثاث"
-        class="flex items-center gap-3 focus:outline-none"
+        aria-label="شركة الزناتي لنقل ورفع الأثاث"
+        class="flex items-center focus:outline-none"
       >
         <BrandLogo size="md" />
-        <div class="hidden sm:block">
-          <div class="text-lg font-bold leading-tight text-red-950 dark:text-amber-300">
-            {{ businessInfo.name }}
-          </div>
-          <div class="text-xs font-semibold text-stone-600 dark:text-stone-300">
-            الإسكندرية • وجميع المحافظات
-          </div>
-        </div>
       </NuxtLink>
 
       <!-- Desktop Nav -->

@@ -54,7 +54,7 @@ import { businessInfo } from '~/data/business'
         </p>
 
         <a
-          :href="`https://wa.me/201099658770?text=${encodeURIComponent('مرحباً، أريد الاستفسار عن إنشاء موقع مثل موقع شركة المحترف لنقل ورفع الأثاث عبر منصة Zaydex')}`"
+          :href="`https://wa.me/201099658770?text=${encodeURIComponent('مرحباً، أريد الاستفسار عن إنشاء موقع مثل موقع شركة الزناتي لنقل ورفع الأثاث عبر منصة Zaydex')}`"
           target="_blank"
           rel="noopener noreferrer"
           class="group inline-flex items-center gap-2 rounded-full border border-stone-200 bg-stone-100 px-3.5 py-1.5 shadow-xs transition-all hover:bg-stone-200 hover:shadow-sm dark:border-white/10 dark:bg-white/5 dark:hover:bg-white/10"

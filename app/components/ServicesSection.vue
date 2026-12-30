@@ -9,7 +9,7 @@ import { businessInfo } from '~/data/business'
         <span
           class="inline-block rounded-full bg-red-800/10 px-4 py-1 text-sm font-semibold text-red-800 dark:bg-amber-500/15 dark:text-amber-400"
         >
-          خدمات المحترف لنقل ورفع الأثاث
+          خدمات الزناتي لنقل ورفع الأثاث
         </span>
         <h2 class="mt-4 text-3xl font-bold text-stone-900 sm:text-4xl dark:text-white">
           كل ما تحتاجه لنقل ورفع أثاثك بأمان تام

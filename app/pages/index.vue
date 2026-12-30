@@ -11,7 +11,7 @@ useSeoMeta({
   title: `${businessInfo.name} | سيبها لناسها`,
   description: businessInfo.tagline,
   keywords:
-    'المحترف لنقل ورفع الأثاث, شركة المحترف, نقل موبيليا الاسكندرية, نقل اثاث الاسكندرية, ونش هيدروليك, تغليف الاثاث, فك وتركيب اثاث',
+    'الزناتي لنقل ورفع الأثاث, شركة الزناتي, نقل موبيليا الاسكندرية, نقل اثاث الاسكندرية, ونش هيدروليك, تغليف الاثاث, فك وتركيب اثاث',
   ogSiteName: businessInfo.fullName,
   ogLocale: 'ar_AR',
   ogType: 'website',

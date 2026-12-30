@@ -27,7 +27,7 @@ const filteredGallery = computed(() => {
           معرض الأعمال والمعدات
         </span>
         <h2 class="mt-4 text-3xl font-bold text-stone-900 sm:text-4xl dark:text-white">
-          أسطول المحترف والأوناش الهيدروليك
+          أسطول الزناتي والأوناش الهيدروليك
         </h2>
         <p class="mt-3 text-base text-stone-600 dark:text-stone-400">
           شاهد تجهيزاتنا من الأوناش الهيدروليك والسيارات المغلقة وفريق التغليف والفك والتركيب.

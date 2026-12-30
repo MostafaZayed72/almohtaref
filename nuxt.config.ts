@@ -9,7 +9,7 @@ export default defineNuxtConfig({
 
   runtimeConfig: {
     public: {
-      siteUrl: 'https://www.almohtaref-moving.com',
+      siteUrl: 'https://www.alzanaty-moving.com',
     },
   },
 
@@ -31,14 +31,14 @@ export default defineNuxtConfig({
         lang: 'ar',
         dir: 'rtl',
       },
-      title: 'المحترف لنقل ورفع الأثاث | سيبها لناسها',
+      title: 'الزناتي لنقل ورفع الأثاث | سيبها لناسها',
       meta: [
         { charset: 'utf-8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         {
           name: 'description',
           content:
-            'شركة المحترف لنقل ورفع الموبيليا والأثاث المنزلي بالإسكندرية وجميع المحافظات - أمان تام، سرعة في الإنجاز، ونش هيدروليك لجميع الأدوار، وسيارات مغلقة ومجهزة.',
+            'شركة الزناتي لنقل ورفع الموبيليا والأثاث المنزلي بالإسكندرية وجميع المحافظات - أمان تام، سرعة في الإنجاز، ونش هيدروليك لجميع الأدوار، وسيارات مغلقة ومجهزة.',
         },
       ],
       link: [

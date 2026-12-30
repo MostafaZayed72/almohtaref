@@ -147,7 +147,7 @@ useHead({
         class="mt-12 rounded-3xl border border-amber-500/35 bg-gradient-to-l from-crimson-900 via-red-950 to-crimson-950 p-8 text-white shadow-xl"
       >
         <h3 class="text-xl font-bold sm:text-2xl">
-          تحتاج إلى نقل أو رفع أثاثك مع شركة المحترف؟
+          تحتاج إلى نقل أو رفع أثاثك مع شركة الزناتي؟
         </h3>
         <p class="mt-2 text-sm text-stone-200">
           فريقنا في الإسكندرية وجميع المحافظات متاح على مدار الساعة للرد على استفساراتكم.

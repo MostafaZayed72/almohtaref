@@ -14,20 +14,20 @@ useHead({
 useSeoMeta({
   title: `المقالات ونصائح نقل الأثاث | ${businessInfo.fullName}`,
   description:
-    'مقالات وإرشادات عملية من شركة المحترف لنقل ورفع الأثاث في الإسكندرية حول الأوناش الهيدروليك والكهربائية، التغليف، والسيارات المغلقة.',
+    'مقالات وإرشادات عملية من شركة الزناتي لنقل ورفع الأثاث في الإسكندرية حول الأوناش الهيدروليك والكهربائية، التغليف، والسيارات المغلقة.',
   ogSiteName: businessInfo.fullName,
   ogLocale: 'ar_AR',
   ogType: 'website',
   ogUrl: `${siteOrigin}/articles`,
   ogTitle: `المقالات ونصائح نقل الأثاث | ${businessInfo.fullName}`,
   ogDescription:
-    'دليلك الشامل لنقل ورفع الأثاث بأمان تام مع شركة المحترف في الإسكندرية وجميع المحافظات.',
+    'دليلك الشامل لنقل ورفع الأثاث بأمان تام مع شركة الزناتي في الإسكندرية وجميع المحافظات.',
   ogImage: ogImageUrl,
   ogImageAlt: `المقالات ونصائح نقل الأثاث | ${businessInfo.fullName}`,
   twitterCard: 'summary_large_image',
   twitterTitle: `المقالات ونصائح نقل الأثاث | ${businessInfo.fullName}`,
   twitterDescription:
-    'دليلك الشامل لنقل ورفع الأثاث بأمان تام مع شركة المحترف في الإسكندرية وجميع المحافظات.',
+    'دليلك الشامل لنقل ورفع الأثاث بأمان تام مع شركة الزناتي في الإسكندرية وجميع المحافظات.',
   twitterImage: ogImageUrl,
 })
 

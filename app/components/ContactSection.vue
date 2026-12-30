@@ -117,7 +117,7 @@ function submitToWhatsapp() {
             احجز أو اطلب تسعيرة سريعة عبر واتساب
           </h3>
           <p class="mt-1 text-sm text-stone-600 dark:text-stone-400">
-            اكتب بياناتك وسيتم تحويلك مباشرة لمحادثة واتساب مع فريق المحترف.
+            اكتب بياناتك وسيتم تحويلك مباشرة لمحادثة واتساب مع فريق الزناتي.
           </p>
 
           <form class="mt-6 grid gap-4 sm:grid-cols-2" @submit.prevent="submitToWhatsapp">

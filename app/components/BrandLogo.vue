@@ -32,7 +32,7 @@ const sizeClasses: Record<NonNullable<Props['size']>, string> = {
     >
       <img
         src="/images/logo.jpg"
-        alt="شعار شركة المحترف لنقل ورفع الأثاث"
+        alt="شعار شركة الزناتي لنقل ورفع الأثاث"
         class="h-full w-full scale-[1.05] rounded-full object-cover object-center"
         loading="eager"
       />

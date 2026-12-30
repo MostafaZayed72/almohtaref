@@ -18,7 +18,7 @@ const rowTwoLoop = computed(() => [...businessInfo.testimonialsRowTwo, ...busine
           آراء عملائنا
         </span>
         <h2 class="mt-4 text-3xl font-bold text-stone-900 sm:text-4xl dark:text-white">
-          ماذا يقول عملاء المحترف عن تجربتهم؟
+          ماذا يقول عملاء الزناتي عن تجربتهم؟
         </h2>
         <p class="mt-3 text-base text-stone-600 dark:text-stone-400">
           أكثر من ١٢ تقييم حقيقي يعكس ثقة عملائنا في الإسكندرية وجميع المحافظات.
